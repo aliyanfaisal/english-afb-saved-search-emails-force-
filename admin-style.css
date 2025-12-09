@@ -1,0 +1,113 @@
+.fix-houzez-admin .card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    margin: 20px 0;
+    padding: 20px;
+    min-height: 100% !important;
+    max-width: 100% !important;
+}
+
+.fix-houzez-admin .card h2 {
+    margin-top: 0;
+    color: #23282d;
+    font-size: 18px;
+}
+
+.fix-houzez-admin .status-info {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.fix-houzez-admin .status-item {
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #0073aa;
+}
+
+.fix-houzez-admin .status-item strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #23282d;
+}
+
+.fix-houzez-admin .manual-actions {
+    text-align: center;
+    padding: 30px;
+}
+
+.fix-houzez-admin .button-primary {
+    font-size: 16px;
+    padding: 10px 20px;
+    height: auto;
+}
+
+/* Grid layout for top cards */
+.fix-houzez-admin .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.fix-houzez-admin .card-grid .card {
+    margin: 0; /* grid manages spacing */
+}
+
+.fix-houzez-admin .card-grid .full-span {
+    grid-column: 1 / -1; /* span both columns */
+}
+
+@media (max-width: 782px) {
+    .fix-houzez-admin .card-grid {
+        grid-template-columns: 1fr;
+    }
+    .fix-houzez-admin .card-grid .full-span {
+        grid-column: auto;
+    }
+}
+
+.fix-houzez-admin .email-logs {
+    margin-top: 15px;
+}
+
+.fix-houzez-admin .email-logs h3 {
+    margin-bottom: 10px;
+    color: #23282d;
+}
+
+.fix-houzez-admin .email-logs table {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.fix-houzez-admin .status-sent {
+    color: #46b450;
+    font-weight: 600;
+}
+
+.fix-houzez-admin .status-failed {
+    color: #dc3232;
+    font-weight: 600;
+}
+
+/* Badges for matched filters */
+.fh-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.fh-badge {
+    display: inline-block;
+    background: #f0f7ff;
+    color: #13406a;
+    border: 1px solid #c2ddf5;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+}
